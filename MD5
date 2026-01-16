@@ -1,0 +1,13 @@
+21820cf160242710b10f52e60a062181 *DESCRIPTION
+e011015d316af511f90a3082994af713 *LICENSE
+6bbc694d258ed51227f2f69f523b314e *NAMESPACE
+989557f60c5d83991aa5e0d92987dd07 *R/helper_functions.R
+54e439440824428d1f2297dc4cbc448a *R/remode.R
+054de054d13a1597594ae7e4c7f8c624 *R/remode_stability.R
+d141164eb788cdc3a841549c13080094 *README.md
+095811629f0c244eedcc9d58d9f125f0 *man/plot.remode_result.Rd
+cb31b324c88312364f927c277b5e25da *man/print.remode_result.Rd
+2b5b91590dc246cf204551ec70e3cd77 *man/remode.Rd
+a9f4112f0ad5dd254395a72194dfe30c *man/remode_stability.Rd
+f861532dc292a381f20dc9c6d583ccb3 *tests/testthat.R
+3838f655e5a49ae8a002489a054fc6d4 *tests/testthat/test-remode.R
